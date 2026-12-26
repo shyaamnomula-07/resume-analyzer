@@ -1,22 +1,31 @@
 # AI Resume Analyzer
 
-Compares a PDF resume with a job description: matched skills (with resume evidence), missing skills and suggestions.
+**Live demo:** https://resume-analyzer-zsz9.onrender.com
 
-## Setup (Node.js 20 or newer)
+Compares a PDF resume with a job description and shows matched skills (with resume evidence), missing skills and suggested changes.
+
+The first load can take about a minute. Please use a made-up resume: the file is sent to Google's Gemini API.
+
+## Tech stack
+
+React, Vite, Node.js, Express, Gemini API, Render
+
+## Run locally (Node.js 20 or newer)
+
+Create a Gemini API key in Google AI Studio.
 
 Terminal 1:
 
     cd server
-    npm install express multer dotenv @anthropic-ai/sdk
+    npm install
     copy .env.example .env     # macOS/Linux: cp
-    # put your Anthropic API key in .env
+    # set GEMINI_API_KEY in .env
     npm start
 
 Terminal 2:
 
     cd client
-    npm install react react-dom
-    npm install -D vite @vitejs/plugin-react
+    npm install
     npm run dev
 
-Open the address Vite prints. Use a made-up resume for demos and screenshots.
+Open the address Vite prints.
